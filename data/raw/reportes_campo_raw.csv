@@ -1,0 +1,304 @@
+ID_Orden,Fecha_Reporte,Provincia,Tipo_Activo,Tipo_Mantenimiento,Estado,Horas_Parada,Tiempo_Respuesta_Hrs,Costo_USD
+OT-2026-001,24/11/2026,el coca,Sistema Hidroneumático,Preventivo,operativo,0.86,10.83,260.53
+OT-2026-002,23/05/2026,MANABI,PLANTA ÓSMOSIS,Correctivo,Operativo,8.76,13.86,486.55
+OT-2026-003,2026-10-10,Pichincha,Tablero Eléctrico / UPS,Correctivo,Operativo,5.08,"14,03",117.63
+OT-2026-004,17/05/2026,Sucumbíos,Planta Ósmosis,Preventivo,Operativo,"3,05",N/A,183.96
+OT-2026-005,2026-02-03,Pichincha,Tablero Eléctrico / UPS,Correctivo,Operativo,12.49,8.53,"331,53"
+OT-2026-006,12-03-2026,Guayas,Planta Ósmosis,Correctivo,En Alerta,8.85,"7,23",348.86
+OT-2026-007,2026-05-17,Manabí,sistema hidroneumatico,Preventivo,Operativo,2.09,"5,11",322.56
+OT-2026-008,2026-10-04,Imbabura,Tablero Eléctrico / UPS,Correctivo,Operativo,9.82,17.74,145.39
+OT-2026-009,30/09/2026,Manabí,Generador Eléctrico,Correctivo,Fuera de Servicio,21.56,16.76,635.73
+OT-2026-010,2026-05-07,PICHINCHA,Sistema Hidroneumático,preventivo,Operativo,2.56,1.53,47.09
+OT-2026-011,23/10/2026,Guayas,Equipo Crítico,Correctivo,OPERATIVO,3.55,"8,67","745,75"
+OT-2026-012,02-10-2026,el oro ,Equipo Crítico,Preventivo,Operativo,3.56,"15,48",132.02
+OT-2026-013,2026-04-20,Tungurahua,Planta Ósmosis,Preventivo,Operativo,"1,87","5,49","622,75"
+OT-2026-014,2026-10-05,El Coca,sistema hidroneumatico,Preventivo,Operativo,2.26,"17,31",293.14
+OT-2026-015,2026-11-14,orellana ,Tablero Eléctrico / UPS,Preventivo,Operativo,1.41,5.15,"256,99"
+OT-2026-016,2026-10-03,Pichincha,Sistema Hidroneumático,Preventivo,Operativo,0.74,8.17,116.09
+OT-2026-017,23-02-2026,Loja,Generador Eléctrico,Preventivo,En Alerta,"5,51",6.50,143.99
+OT-2026-018,2026-01-23,El Coca,Generador Eléctrico,Correctivo,Operativo,"13,86",0.67,658.92
+OT-2026-019,21/01/2026,Tungurahua,Generador Eléctrico,Correctivo,Operativo,"7,66",17.54,"666,85"
+OT-2026-020,2026-06-20,Manabí,Equipo Crítico,Correctivo,En Alerta,19.91,"15,76",
+OT-2026-021,2026-07-24,El Oro,PLANTA ÓSMOSIS,Correctivo,Operativo,"12,26",9.88,628.82
+OT-2026-022,2026-06-10,El Oro,Tablero Eléctrico / UPS,Preventivo,En Alerta,4.35,14.61,54.38
+OT-2026-023,2026-03-05,Sucumbíos,Sistema Hidroneumático,Preventivo,Operativo,1.64,3.86,247.89
+OT-2026-024,18/04/2026,El Oro,Tablero Eléctrico / UPS,Preventivo,Operativo,2.05,"14,39",258.90
+OT-2026-025,2026-05-01,Azuay,Generador Eléctrico,Correctivo,Operativo,2.74,"13,95",1076.48
+OT-2026-026,24-02-2026,Manabí,Generador Eléctrico,Preventivo,Fuera de Servicio,12.80,8.49,93.90
+OT-2026-027,2026-09-16,El Oro,Tablero Eléctrico / UPS,Preventivo,Operativo,3.52,"15,20",185.82
+OT-2026-028,2026-10-04,Orellana,Generador Eléctrico,Preventivo,Operativo,2.97,10.00,100.57
+OT-2026-029,2026-07-14,Guayas,Sistema Hidroneumático,Preventivo,Operativo,3.62,13.36,288.20
+OT-2026-030,2026-03-26,Tungurahua,Generador Eléctrico,Correctivo,Operativo,16.51,1.97,697.77
+OT-2026-031,23-05-2026,Sucumbíos,Equipo Crítico,Preventivo,Operativo,"0,57",,"452,20"
+OT-2026-032,2026-08-31,Azuay,Tablero Eléctrico / UPS,Correctivo,Operativo,6.10,17.37,314.00
+OT-2026-033,2026-07-12,El Oro,generador eléctrico ,Preventivo,Operativo,2.70,15.38,118.51
+OT-2026-034,04/08/2026,Manabí,Planta Ósmosis,Preventivo,Operativo,3.62,3.58,354.35
+OT-2026-035,2026-06-15,Tungurahua,Planta Ósmosis,Preventivo,Operativo,3.13,6.39,417.66
+OT-2026-036,2026-10-12,Orellana,Generador Eléctrico,preventivo,Operativo,2.21,11.80,430.89
+OT-2026-037,26/06/2026,el oro ,Tablero Eléctrico / UPS,Preventivo,Operativo,1.45,3.87,121.45
+OT-2026-038,2026-11-02,PICHINCHA,Planta Ósmosis,Correctivo,OPERATIVO,N/A,2.72,515.05
+OT-2026-039,2026-04-05,imbabura,Sistema Hidroneumático,Correctivo,operativo,15.15,11.52,317.82
+OT-2026-040,2026-04-26,Manabí,Equipo Crítico,Preventivo,Operativo,3.51,"11,37","763,12"
+OT-2026-041,2026-02-08,Pichincha,Equipo Crítico,Preventivo,Operativo,1.52,12.80,239.72
+OT-2026-042,2026-10-06,Pichincha,generador eléctrico ,Correctivo,En Alerta,5.68,10.46,286.28
+OT-2026-043,2026-08-10,Sucumbíos,Tablero Eléctrico / UPS,Preventivo,operativo,3.87,17.14,"310,85"
+OT-2026-044,27/10/2026,El Oro,Equipo Crítico,Correctivo,Operativo,,3.31,592.20
+OT-2026-045,26-07-2026,Tungurahua,Planta Ósmosis,Correctivo,Operativo,8.61,13.74,"381,10"
+OT-2026-046,2026-11-19,azuay,Generador Eléctrico,Correctivo,Operativo,2.22,15.22,520.12
+OT-2026-047,2026-08-30,Pichincha,Tablero Eléctrico / UPS,Preventivo,Operativo,null,1.72,281.80
+OT-2026-048,2026-09-08,tungurahua,Equipo Crítico,Preventivo,Operativo,2.43,6.13,454.97
+OT-2026-049,2026-07-17,Imbabura,Generador Eléctrico,Preventivo,Operativo,2.26,"15,80",350.93
+OT-2026-050,16/05/2026,El Oro,Equipo Crítico,correctivo,En Alerta,18.54,"13,08","1343,64"
+OT-2026-051,2026-02-20,Manabí,planta ósmosis ,Preventivo,Operativo,"3,66",5.63,116.44
+OT-2026-052,2026-05-04,Guayas,Tablero Eléctrico / UPS,Preventivo,Operativo,1.39,81.85,122.73
+OT-2026-053,2026-05-09,Guayas,Sistema Hidroneumático,Preventivo,Operativo,2.19,10.56,114.03
+OT-2026-054,2026-01-26,Loja,Equipo Crítico,Correctivo,En Alerta,"19,42",3.83,N/A
+OT-2026-055,2026-01-18,Guayas,Generador Eléctrico,Preventivo,Operativo,3.12,9.94,153.60
+OT-2026-056,2026-06-23,Manabí,Equipo Crítico,Correctivo,Operativo,17.46,17.65,1344.76
+OT-2026-057,2026-05-15,Guayas,sistema hidroneumático ,Preventivo,Operativo,"0,59",16.52,302.31
+OT-2026-058,2026-09-10,Orellana,Generador Eléctrico,Correctivo,Operativo,9.26,17.05,773.69
+OT-2026-059,2026-01-17,Sucumbíos,Generador Eléctrico,Preventivo,FUERA DE SERVICIO,"21,83",17.61,117.29
+OT-2026-060,2026-01-26,Manabí,Generador Eléctrico,Correctivo,En Alerta,9.05,14.73,927.60
+OT-2026-061,31/03/2026,ORELLANA,Planta Ósmosis,Preventivo,Operativo,3.26,"75,92",428.59
+OT-2026-062,2026-11-11,ORELLANA,tablero electrico / ups,Preventivo,operativo,0.61,7.96,363.54
+OT-2026-063,2026-11-02,Guayas,Equipo Crítico,Preventivo,Operativo,3.28,15.86,158.95
+OT-2026-064,2026-06-10,el oro ,Sistema Hidroneumático,preventivo,Operativo,3.73,"2,13",64.54
+OT-2026-065,2026-08-05,Tungurahua,planta ósmosis ,Correctivo,Operativo,7.63,11.99,837.01
+OT-2026-066,2026-11-15,Azuay,tablero electrico / ups,Preventivo,Fuera de Servicio,12.65,null,126.65
+OT-2026-067,2026-07-12,el oro ,sistema hidroneumatico,Preventivo,Operativo,1.64,15.96,318.95
+OT-2026-068,28/02/2026,El Oro,PLANTA ÓSMOSIS,Preventivo,Operativo,2.20,"77,35",473.60
+OT-2026-069,2026-08-09,Pichincha,Equipo Crítico,Preventivo,OPERATIVO,2.46,7.45,540.95
+OT-2026-070,2026-02-28,El Oro,Sistema Hidroneumático,PREVENTIVO,Fuera de Servicio,14.62,"2,35",245.68
+OT-2026-071,2026-09-29,guayas,sistema hidroneumático ,Preventivo,Fuera de Servicio,10.61,3.54,87.98
+OT-2026-072,2026-11-16,El Oro,Sistema Hidroneumático,Preventivo,OPERATIVO,2.05,1.48,133.12
+OT-2026-073,17/09/2026,El Oro,tablero electrico / ups,Preventivo,En Alerta,8.69,"6,13",185.71
+OT-2026-074,2026-01-21,Pichincha,Equipo Crítico, Correctivo,Operativo,"11,76",7.28,652.00
+OT-2026-075,05/11/2026,tungurahua,Sistema Hidroneumático,Preventivo,Operativo,3.71,12.09,135.28
+OT-2026-076,27/09/2026,El Coca,EQUIPO CRÍTICO,Preventivo,Operativo ,1.58,N/A,736.31
+OT-2026-077,2026-11-13,orellana ,Equipo Crítico,Preventivo,Operativo,2.92,13.12,511.07
+OT-2026-078,2026-06-08,Imbabura,Equipo Crítico,Correctivo,Operativo,12.85,13.97,"940,31"
+OT-2026-079,04/09/2026,Tungurahua,Tablero Eléctrico / UPS,Correctivo,operativo,10.25,3.31,153.79
+OT-2026-080,22/07/2026,Guayas,generador electrico,Preventivo,Operativo,"1,29",13.01,221.69
+OT-2026-081,2026-01-03,Loja,PLANTA ÓSMOSIS,Preventivo,En Alerta,6.06,5.54,508.16
+OT-2026-082,2026-11-20,Guayas,Generador Eléctrico,Correctivo,Operativo,2.03,3.78,N/A
+OT-2026-083,2026-01-23,Azuay,Sistema Hidroneumático,Preventivo,Operativo ,3.26,11.49,145.34
+OT-2026-084,2026-09-03,Azuay,Generador Eléctrico,Preventivo,En Alerta,3.32,"1,23",209.68
+OT-2026-085,2026-01-25, TUNGURAHUA,Sistema Hidroneumático,Preventivo,En Alerta,5.23,6.43,161.41
+OT-2026-086,2026-04-03,Guayas,Sistema Hidroneumático,Preventivo,Operativo,1.53,3.42,174.76
+OT-2026-087,30-01-2026,el coca,Equipo Crítico,Preventivo,En Alerta,,14.17,737.42
+OT-2026-088,2026-07-10,El Oro,Planta Ósmosis,Preventivo,Operativo,1.89,2.49,463.50
+OT-2026-089,27/05/2026,Sucumbíos,Equipo Crítico,Preventivo,Operativo,0.76,17.95,199.13
+OT-2026-090,2026-03-22,sucumbíos ,Generador Eléctrico,Correctivo,Operativo,3.94,"14,33",320.15
+OT-2026-091,2026-09-03,Guayas,Equipo Crítico,Correctivo,Operativo,17.56,12.40,1040.70
+OT-2026-092,2026-01-29,Manabí,Tablero Eléctrico / UPS,Preventivo,Operativo,"1,63",16.97,269.82
+OT-2026-093,15/09/2026,Azuay,Tablero Eléctrico / UPS,correctivo,Operativo,12.54,"15,24",544.74
+OT-2026-094,2026-11-13,Azuay,Equipo Crítico,Correctivo,Operativo,12.27,14.63,"565,72"
+OT-2026-095,13-06-2026,Sucumbíos,Sistema Hidroneumático,CORRECTIVO,Operativo,7.93,8.66,412.94
+OT-2026-096,2026-06-17,LOJA,Sistema Hidroneumático,Preventivo,Operativo,"3,99",9.20,180.84
+OT-2026-097,2026-08-29,Pichincha,Planta Ósmosis,Correctivo,Operativo,16.12,6.90,1011.73
+OT-2026-098,16/11/2026,sucumbíos ,Planta Ósmosis,Preventivo,operativo,1.81,6.90,"657,40"
+OT-2026-099,2026-09-21,Orellana,Tablero Eléctrico / UPS,Preventivo,Operativo,2.66,"9,38",313.00
+OT-2026-100,2026-06-07,MANABI,planta ósmosis ,Preventivo,Operativo,2.79,"4,48",648.93
+OT-2026-101,2026-02-26,Pichincha,Equipo Crítico,preventivo,Operativo,2.92,16.61,363.16
+OT-2026-102,2026-03-30,Guayas,Tablero Eléctrico / UPS,Preventivo,Operativo,3.20,12.63,273.58
+OT-2026-103,17-04-2026,Sucumbíos,Equipo Crítico,Preventivo,Operativo,3.77,2.63,628.83
+OT-2026-104,10/02/2026,El Oro,equipo crítico ,Correctivo,Operativo,5.42,10.34,"1299,82"
+OT-2026-105,2026-07-31,El Oro,Equipo Crítico,Preventivo,En Alerta,6.17,16.86,"459,74"
+OT-2026-106,21-10-2026,Pichincha,Planta Ósmosis,Correctivo,Operativo,16.12,null,367.32
+OT-2026-107,21/06/2026,Pichincha,Tablero Eléctrico / UPS,Preventivo,EN ALERTA,3.33,6.29,"203,36"
+OT-2026-108,24-11-2026,Tungurahua,Equipo Crítico,Preventivo,Operativo,2.84,6.16,null
+OT-2026-109,2026-07-04,Sucumbíos,Planta Ósmosis,Correctivo,Operativo,"4,56",16.04,963.33
+OT-2026-110,2026-08-21,Sucumbíos,Tablero Eléctrico / UPS,Preventivo,Operativo,3.69,14.95,285.38
+OT-2026-111,2026-02-27,Orellana,Tablero Eléctrico / UPS,Correctivo,Operativo,"10,59","8,23",179.94
+OT-2026-112,2026-10-16,ORELLANA,Equipo Crítico,correctivo,Operativo,2.35,N/A,"499,22"
+OT-2026-113,2026-03-11,Manabí,EQUIPO CRÍTICO,Preventivo ,En Alerta,4.96,17.37,712.81
+OT-2026-114,02/06/2026,Guayas,Tablero Eléctrico / UPS,Preventivo ,Operativo,1.30,,"189,24"
+OT-2026-115,2026-11-01,Orellana,TABLERO ELÉCTRICO / UPS,Correctivo,En Alerta,9.11,13.70,101.02
+OT-2026-116,02-05-2026,Pichincha,generador eléctrico ,Correctivo,Operativo,8.62,10.85,391.80
+OT-2026-117,13-06-2026,Sucumbíos,Equipo Crítico,Preventivo,Operativo,3.14,"5,76","406,73"
+OT-2026-118,15/04/2026,El Oro,Planta Ósmosis,Correctivo,En Alerta,5.43,12.29,1008.31
+OT-2026-119,2026-06-20,Pichincha,Planta Ósmosis,Preventivo,Operativo,3.10,16.50,519.46
+OT-2026-120,2026-06-07,pichincha ,Tablero Eléctrico / UPS,Correctivo,Operativo,14.85,6.10,545.90
+OT-2026-121,2026-08-02,Pichincha,Generador Eléctrico,Preventivo,Operativo,"3,42",12.48,"307,67"
+OT-2026-122,2026-10-07,guayas ,Tablero Eléctrico / UPS,Correctivo,Fuera de Servicio,17.72,1.35,622.43
+OT-2026-123,12-11-2026,Loja,Equipo Crítico,Preventivo,Operativo,"1,94",9.88,91.54
+OT-2026-124,2026-05-04,Pichincha,Tablero Eléctrico / UPS,Preventivo,Operativo,3.28,8.53,N/A
+OT-2026-125,2026-07-14,El Oro,Equipo Crítico,Preventivo ,Operativo,1.10,14.23,424.90
+OT-2026-126,2026-05-19,El Coca,Planta Ósmosis,Correctivo,Operativo,"10,69","15,38","930,67"
+OT-2026-127,19/07/2026,Azuay,TABLERO ELÉCTRICO / UPS,Preventivo,Operativo ,0.99,9.26,360.27
+OT-2026-128,2026-01-16,AZUAY ,Equipo Crítico,Preventivo,operativo,3.79,"12,06",377.98
+OT-2026-129,2026-07-04,Orellana,Planta Ósmosis,correctivo,Operativo,14.18,8.04,281.41
+OT-2026-130,2026-05-30,EL ORO,Planta Ósmosis,Correctivo,OPERATIVO,17.88,12.49,445.52
+OT-2026-131,07/05/2026,Sucumbíos,Equipo Crítico,Preventivo,Operativo,0.87,6.31,"290,21"
+OT-2026-132,14/06/2026,Azuay,Generador Eléctrico,Preventivo,Operativo,1.89,11.58,"221,91"
+OT-2026-133,07/10/2026,pichincha ,Tablero Eléctrico / UPS,PREVENTIVO,Operativo,3.80,15.05,"107,93"
+OT-2026-134,03/11/2026,Guayas,Equipo Crítico,Preventivo,fuera de servicio,10.20,12.78,null
+OT-2026-135,28/11/2026,El Oro,Sistema Hidroneumático,Correctivo,Operativo,2.17,9.58,233.91
+OT-2026-136,2026-01-13,GUAYAS,Sistema Hidroneumático,Preventivo ,Fuera de Servicio,9.46,8.47,"318,74"
+OT-2026-137,25/06/2026,Azuay,Generador Eléctrico,Correctivo,Operativo,10.26,7.96,659.15
+OT-2026-138,2026-08-19,Azuay,Equipo Crítico,Preventivo,Operativo,1.47,10.60,565.59
+OT-2026-139,2026-06-10,Azuay,Tablero Eléctrico / UPS,Preventivo,Operativo,"1,73","12,29",188.35
+OT-2026-140,14/03/2026,Guayas,equipo critico,Preventivo,OPERATIVO,1.98,16.59,415.80
+OT-2026-141,2026-09-06,Orellana,equipo critico,Correctivo,Operativo,"9,92",15.20,1099.84
+OT-2026-142,2026-10-17,Sucumbíos,equipo crítico ,Preventivo,Operativo,0.90,6.92,"614,83"
+OT-2026-143,2026-01-17,El Oro,Sistema Hidroneumático,Correctivo,Operativo,15.84,4.17,150.38
+OT-2026-144,31-01-2026,Guayas,Tablero Eléctrico / UPS,Preventivo,OPERATIVO,1.63,5.18,"268,11"
+OT-2026-145,09/03/2026,Pichincha,Sistema Hidroneumático,Correctivo,en  alerta,16.71,7.75,370.27
+OT-2026-146,2026-09-07,El Oro,Planta Ósmosis,Correctivo,En Alerta,7.66,15.38,1297.47
+OT-2026-147,08/03/2026,Guayas,EQUIPO CRÍTICO,CORRECTIVO,En Alerta,"18,33",0.78,"208,14"
+OT-2026-148,2026-05-21,Orellana,Sistema Hidroneumático,Preventivo,Operativo,3.66,"5,85","93,17"
+OT-2026-149,16/08/2026,orellana ,Sistema Hidroneumático,Correctivo,Fuera de Servicio,16.03,13.29,159.12
+OT-2026-150,2026-02-05,Guayas,Planta Ósmosis,Preventivo,Operativo,"1,73",16.60,212.51
+OT-2026-151,2026-08-08,Pichincha,generador eléctrico ,Preventivo,Operativo,"1,37",5.49,356.08
+OT-2026-152,2026-05-03,Guayas,Planta Ósmosis,Preventivo,Operativo,"0,75",76.97,601.02
+OT-2026-153,2026-02-07,Orellana,Planta Ósmosis,Preventivo,Operativo,3.73,"5,51","635,49"
+OT-2026-154,2026-02-10,Guayas,Generador Eléctrico,Correctivo,Operativo,"7,23",11.87,"692,50"
+OT-2026-155,2026-11-10,Azuay,Sistema Hidroneumático,Correctivo,Operativo,4.81,0.70,88.48
+OT-2026-156,2026-03-02,Manabí,Planta Ósmosis,Preventivo ,Operativo,2.33,11.48,241.20
+OT-2026-157,01-03-2026,Pichincha,TABLERO ELÉCTRICO / UPS,Preventivo,En Alerta,3.36,3.63,54.90
+OT-2026-158,2026-03-03,Guayas,Planta Ósmosis,Preventivo,en alerta,5.27,5.44,"638,60"
+OT-2026-159,2026-07-08,AZUAY ,Equipo Crítico,Correctivo,EN ALERTA,18.70,16.82,907.00
+OT-2026-160,23/02/2026,Pichincha,Generador Eléctrico,Preventivo,Fuera de Servicio,14.94,75.55,137.77
+OT-2026-161,2026-07-21,Orellana,Tablero Eléctrico / UPS,Preventivo,Operativo,0.96,"16,71",134.50
+OT-2026-162,25/02/2026,Pichincha,Generador Eléctrico,Preventivo ,Operativo,0.92,"8,41",240.54
+OT-2026-163,2026-03-17,Orellana,Generador Eléctrico,Correctivo,Operativo,"2,78",3.54,"414,68"
+OT-2026-164,01/02/2026,Manabí,generador electrico,Preventivo,En Alerta,"6,02",5.03,370.02
+OT-2026-165,2026-03-04,Orellana,Equipo Crítico,Preventivo,Fuera de Servicio,16.95,7.97,579.86
+OT-2026-166,13/09/2026,El Oro,Tablero Eléctrico / UPS,Preventivo,OPERATIVO,1.84,14.45,175.83
+OT-2026-167,2026-10-17,Guayas,Equipo Crítico,Preventivo,Operativo,"2,59","5,42","100,22"
+OT-2026-168,01-10-2026,manabi,Planta Ósmosis,Correctivo,Fuera de Servicio,null,17.85,1309.75
+OT-2026-169,2026-03-14,Guayas,GENERADOR ELÉCTRICO, Correctivo,En Alerta,19.41,73.62,649.69
+OT-2026-170,15-06-2026,Orellana,Generador Eléctrico,PREVENTIVO,Fuera de Servicio,24.70,7.04,472.92
+OT-2026-171,2026-09-07,Azuay,Generador Eléctrico,Correctivo,Operativo,null,12.15,718.84
+OT-2026-172,2026-10-18,orellana ,Tablero Eléctrico / UPS,Preventivo,En Alerta,4.16,6.30,247.25
+OT-2026-173,2026-08-17,Orellana,Generador Eléctrico,Preventivo,Operativo,1.40,"77,25",121.42
+OT-2026-174,2026-10-23,azuay,Generador Eléctrico,Preventivo,operativo,3.46,17.15,210.38
+OT-2026-175,2026-08-09,Loja,Generador Eléctrico,Preventivo,Operativo,"0,69",7.66,227.60
+OT-2026-176,2026-09-09, Pichincha,Sistema Hidroneumático,preventivo,Operativo,3.38,2.20,"226,90"
+OT-2026-177,2026-10-06,El Oro,sistema hidroneumatico,CORRECTIVO,Operativo,9.13,"4,46","236,61"
+OT-2026-178,18/07/2026,Manabí,Equipo Crítico, Correctivo,Operativo,16.98,5.73,"943,51"
+OT-2026-179,18-08-2026,Pichincha,Generador Eléctrico,Correctivo,En Alerta,"9,96",17.95,534.98
+OT-2026-180,16-06-2026,tungurahua,Tablero Eléctrico / UPS,Preventivo,EN ALERTA,6.86,7.75,241.87
+OT-2026-181,06-09-2026,Guayas,Equipo Crítico,Preventivo,Operativo,1.00,N/A,499.97
+OT-2026-182,09/09/2026,Tungurahua,Planta Ósmosis,CORRECTIVO,Operativo,6.81,6.12,1030.67
+OT-2026-183,29-01-2026,guayas ,Generador Eléctrico,Preventivo,Operativo,1.91,10.45,441.53
+OT-2026-184,16/09/2026,El Oro,Planta Ósmosis,Correctivo,Operativo,"9,82",,"683,05"
+OT-2026-185,2026-10-20,Manabí,Generador Eléctrico,correctivo,Operativo,N/A,0.85,385.93
+OT-2026-186,2026-11-26,Pichincha,equipo crítico ,Correctivo,Operativo,5.49,11.41,565.79
+OT-2026-187,2026-09-04,Orellana,Sistema Hidroneumático,Correctivo,En Alerta,11.64,3.12,501.26
+OT-2026-188,2026-09-12,Imbabura,Sistema Hidroneumático,Correctivo,Operativo,13.79,14.78,425.57
+OT-2026-189,29-03-2026, TUNGURAHUA,Tablero Eléctrico / UPS,Preventivo,Operativo,0.95,13.85,123.80
+OT-2026-190,2026-10-27,Pichincha,Planta Ósmosis,Preventivo,en alerta,"3,90",9.26,632.97
+OT-2026-191,2026-08-23,Pichincha,Generador Eléctrico,Correctivo,Operativo,12.10,"0,58",296.81
+OT-2026-192,2026-11-21,El Oro,Equipo Crítico,Correctivo,Operativo,"2,60",0.75,422.38
+OT-2026-193,2026-03-08,Orellana,Tablero Eléctrico / UPS,Preventivo,Operativo,3.38,13.24,"136,62"
+OT-2026-194,2026-07-26,Orellana,generador eléctrico ,Correctivo,Operativo,13.75,6.92,695.64
+OT-2026-195,2026-01-11,Orellana,Planta Ósmosis,Preventivo,Operativo,2.42,"12,67",362.78
+OT-2026-196,2026-02-23,Guayas,Tablero Eléctrico / UPS,Preventivo,Operativo,0.87,"5,10",104.36
+OT-2026-197,19-06-2026,Pichincha,PLANTA ÓSMOSIS,Correctivo,En Alerta,17.11,"9,45",943.42
+OT-2026-198,2026-01-21,Tungurahua,Sistema Hidroneumático,Correctivo,Operativo,13.82,1.30,"137,14"
+OT-2026-199,2026-06-25,Pichincha,equipo critico,Preventivo,operativo,3.42,7.88,556.03
+OT-2026-200,2026-08-13,Pichincha,Equipo Crítico,Correctivo,Operativo,15.80,null,1372.41
+OT-2026-201,2026-10-23,Sucumbíos,Generador Eléctrico,Correctivo,Operativo,7.41,2.17,631.32
+OT-2026-202,2026-01-28,Orellana,Generador Eléctrico,Preventivo,Operativo,2.24,"6,11",148.73
+OT-2026-203,2026-10-21,El Oro,equipo critico,Preventivo,Operativo,2.24,7.72,530.83
+OT-2026-204,2026-08-22,Imbabura,Sistema Hidroneumático, Correctivo,En Alerta,20.35,13.04,277.20
+OT-2026-205,2026-09-25,El Oro,Planta Ósmosis,Preventivo,Operativo,0.99,2.37,"502,19"
+OT-2026-206,01-08-2026,Orellana,Tablero Eléctrico / UPS,Preventivo,En Alerta,5.62,0.58,230.94
+OT-2026-207,2026-03-30,Sucumbíos,Generador Eléctrico,Preventivo,Operativo,2.62,7.83,"223,20"
+OT-2026-208,2026-11-05,sucumbíos ,Tablero Eléctrico / UPS,Preventivo,Operativo,3.51,11.57,"270,65"
+OT-2026-209,2026-10-05,Sucumbíos,Sistema Hidroneumático,Correctivo,En Alerta,"16,71",12.30,"425,44"
+OT-2026-210,29/01/2026,Pichincha,Generador Eléctrico,Correctivo,Operativo,4.34,"4,07",185.92
+OT-2026-211,19-07-2026,Pichincha,sistema hidroneumático ,Correctivo,Operativo,8.11,"12,49",327.19
+OT-2026-212,2026-11-28,El Oro,Tablero Eléctrico / UPS,Preventivo,Operativo,3.22,3.60,"352,43"
+OT-2026-213,2026-10-27,Tungurahua,Planta Ósmosis,Preventivo,Operativo,1.04,1.39,178.38
+OT-2026-214,2026-04-23,IMBABURA ,Tablero Eléctrico / UPS,Preventivo,Operativo,1.96,4.37,214.00
+OT-2026-215,2026-11-29,Orellana,Sistema Hidroneumático,Preventivo,En Alerta,8.44,6.12,225.75
+OT-2026-216,2026-09-18,El Oro,Planta Ósmosis,Preventivo,Operativo,"1,62",17.50,137.35
+OT-2026-217,2026-04-16,GUAYAS,Equipo Crítico,Correctivo,Fuera de Servicio,28.22,2.03,358.64
+OT-2026-218,2026-01-09,el oro ,planta ósmosis ,Preventivo,OPERATIVO,2.66,,524.68
+OT-2026-219,2026-03-11,Sucumbíos,Tablero Eléctrico / UPS,Preventivo ,operativo,1.54,15.67,327.38
+OT-2026-220,06-06-2026, Pichincha,Sistema Hidroneumático,Preventivo,En Alerta,5.40,4.92,86.45
+OT-2026-221,2026-05-29,azuay,Sistema Hidroneumático,Preventivo,Operativo,2.21,11.97,141.28
+OT-2026-222,2026-07-06,Manabí,Equipo Crítico,Preventivo,Operativo,3.25,5.34,"571,42"
+OT-2026-223,2026-11-27,azuay,Sistema Hidroneumático,Correctivo,Operativo,10.62,"1,84",N/A
+OT-2026-224,06/10/2026,Tungurahua,Tablero Eléctrico / UPS,Preventivo,En Alerta,6.64,5.59,112.35
+OT-2026-225,2026-03-26,Sucumbíos,Generador Eléctrico,Preventivo,Operativo,3.82,,383.88
+OT-2026-226,2026-07-04,El Oro,Equipo Crítico,Correctivo,Operativo,12.38,11.59,288.10
+OT-2026-227,2026-02-09,Guayas,equipo critico,Correctivo,Operativo,8.49,"14,37","1284,86"
+OT-2026-228,2026-11-05,Sucumbíos,Planta Ósmosis,Correctivo,Operativo,7.28,"8,88",294.38
+OT-2026-229,2026-10-21,Pichincha,Generador Eléctrico,Preventivo,OPERATIVO,3.85,0.83,"355,29"
+OT-2026-230,2026-07-30,Azuay,Tablero Eléctrico / UPS,Correctivo,Operativo,"12,55",6.50,245.53
+OT-2026-231,2026-08-03,MANABI,Tablero Eléctrico / UPS,Preventivo,Operativo,2.65,9.31,52.65
+OT-2026-232,2026-08-04,El Oro,Planta Ósmosis,Correctivo,Operativo,17.01,6.63,725.12
+OT-2026-233,2026-02-12, Pichincha,Tablero Eléctrico / UPS,Preventivo,Operativo,2.98,2.56,295.77
+OT-2026-234,02/10/2026,El Oro,Sistema Hidroneumático,Preventivo,Fuera de Servicio,17.83,"3,63",104.27
+OT-2026-235,02/03/2026,Sucumbíos,EQUIPO CRÍTICO,Correctivo,fuera de servicio,23.75,11.25,"853,65"
+OT-2026-236,2026-05-15,Pichincha,planta osmosis,Preventivo,Operativo,3.76,5.51,320.37
+OT-2026-237,2026-01-18,MANABI,Tablero Eléctrico / UPS,Preventivo,Operativo,1.09,0.51,"51,68"
+OT-2026-238,2026-02-16,Guayas,Tablero Eléctrico / UPS,Correctivo,Operativo,"17,41",3.90,253.39
+OT-2026-239,2026-09-20,Imbabura,Tablero Eléctrico / UPS,Correctivo,Operativo,,13.97,705.73
+OT-2026-240,2026-04-23,Azuay,Generador Eléctrico,Correctivo,Operativo,"7,65",5.11,"643,44"
+OT-2026-241,21/10/2026,Pichincha,Generador Eléctrico,Preventivo,operativo,3.07,4.05,485.43
+OT-2026-242,05/10/2026,IMBABURA ,Equipo Crítico,Preventivo,Operativo ,3.64,5.31,687.88
+OT-2026-243,2026-07-21,Tungurahua,GENERADOR ELÉCTRICO,Preventivo,Operativo,"2,31",80.42,220.25
+OT-2026-244,07/07/2026, Pichincha,Equipo Crítico,Preventivo,Operativo,1.80,3.65,"669,49"
+OT-2026-245,2026-03-18,Guayas,Planta Ósmosis,Preventivo,Operativo,3.98,"13,11",578.40
+OT-2026-246,2026-09-01,manabi,Planta Ósmosis,Preventivo,Operativo,1.76,5.01,412.20
+OT-2026-247,2026-05-26,el oro,Tablero Eléctrico / UPS,Preventivo,Operativo,3.61,11.55,"163,47"
+OT-2026-248,2026-06-25,Pichincha,Sistema Hidroneumático,Correctivo,Operativo,11.69,"14,17","314,71"
+OT-2026-249,2026-05-09,Loja,Planta Ósmosis,Preventivo,Operativo ,0.83,1.44,628.66
+OT-2026-250,2026-05-07,Sucumbíos,Equipo Crítico,Correctivo,Operativo,15.42,15.56,183.89
+OT-2026-251,2026-04-01,Azuay,Equipo Crítico,Correctivo,Operativo,11.02,5.92,
+OT-2026-252,2026-06-26,Pichincha,TABLERO ELÉCTRICO / UPS,Preventivo,Fuera de Servicio,"9,97",5.63,194.57
+OT-2026-253,13-07-2026,Pichincha,Planta Ósmosis,Preventivo,Operativo,"3,18",12.48,613.22
+OT-2026-254,2026-11-13,Guayas,TABLERO ELÉCTRICO / UPS,Preventivo,Operativo,1.03,83.70,354.19
+OT-2026-255,2026-09-13,Imbabura,Equipo Crítico,Correctivo,Operativo,3.28,null,"1191,80"
+OT-2026-256,15/08/2026,Pichincha,Planta Ósmosis,Preventivo,Operativo,0.83,"7,31",472.95
+OT-2026-257,02/06/2026,Pichincha,planta osmosis,correctivo,Operativo,3.81,"3,43",901.24
+OT-2026-258,2026-05-08, Pichincha,Planta Ósmosis,correctivo,Operativo,17.51,6.72,1049.17
+OT-2026-259,09/04/2026,Orellana,Equipo Crítico,Preventivo,Operativo,3.65,5.66,414.86
+OT-2026-260,2026-10-11,Pichincha,Tablero Eléctrico / UPS,PREVENTIVO,Operativo,1.42,80.02,158.94
+OT-2026-261,2026-07-18,Pichincha,equipo critico,Correctivo,operativo,"6,53",2.18,716.09
+OT-2026-262,08/09/2026,Guayas,Tablero Eléctrico / UPS,Preventivo ,Operativo ,2.62,4.15,62.96
+OT-2026-263,2026-01-30,manabi,Sistema Hidroneumático,Preventivo,Operativo,3.42,"9,59",67.68
+OT-2026-264,2026-08-01,Sucumbíos,Tablero Eléctrico / UPS,Preventivo,Operativo,2.83,3.66,326.03
+OT-2026-265,2026-06-16,Tungurahua,Equipo Crítico,Correctivo,Operativo,13.61,4.24,993.35
+OT-2026-266,2026-11-02,Orellana,Generador Eléctrico,Correctivo,Operativo,6.81,"0,88",N/A
+OT-2026-267,21/03/2026,el coca,Sistema Hidroneumático,Correctivo,Operativo,6.10,10.46,258.48
+OT-2026-268,2026-11-01,Azuay,Planta Ósmosis,Correctivo,Operativo,3.26,6.59,null
+OT-2026-269,2026-07-15,Orellana,Tablero Eléctrico / UPS,Preventivo,Operativo,"1,02",1.38,202.78
+OT-2026-270,2026-03-09,el oro,Equipo Crítico,Preventivo,Operativo,1.90,14.04,138.70
+OT-2026-271,05/05/2026,Orellana,EQUIPO CRÍTICO,Preventivo,Fuera de Servicio,14.43,6.11,543.51
+OT-2026-272,2026-04-30,pichincha ,sistema hidroneumatico,Preventivo,Operativo,0.80,"11,37",260.22
+OT-2026-273,2026-05-13,guayas ,tablero electrico / ups,Correctivo,Operativo,13.18,N/A,84.06
+OT-2026-274,2026-07-04,Tungurahua,Planta Ósmosis,preventivo,En Alerta,5.39,,653.38
+OT-2026-275,06-06-2026,El Oro,Equipo Crítico,CORRECTIVO,Operativo,12.95,null,640.11
+OT-2026-276,26-04-2026,Pichincha,Equipo Crítico,Correctivo,Operativo,8.12,11.45,"1485,01"
+OT-2026-277,2026-03-12,Guayas,generador eléctrico ,Correctivo,Operativo,13.28,"17,92",632.00
+OT-2026-278,2026-03-16,Sucumbíos,Sistema Hidroneumático,Correctivo,operativo,8.58,16.15,342.82
+OT-2026-279,2026-11-10,Pichincha,Generador Eléctrico,Preventivo,Operativo,"0,78","15,31",441.20
+OT-2026-280,08-01-2026,Loja,Equipo Crítico,Preventivo,Operativo,1.21,17.21,221.15
+OT-2026-281,2026-07-14,Sucumbíos,Equipo Crítico,Preventivo,operativo,2.58,14.27,442.41
+OT-2026-282,2026-09-22,Manabí,Planta Ósmosis,Preventivo,Operativo,3.60,"3,41",534.86
+OT-2026-283,03/04/2026,MANABI,TABLERO ELÉCTRICO / UPS,Preventivo,Operativo,2.08,"12,97","97,96"
+OT-2026-284,19/08/2026,Azuay,Planta Ósmosis,Preventivo,Operativo,"3,27",7.13,"384,21"
+OT-2026-285,2026-01-27,El Oro,sistema hidroneumático ,Correctivo,Fuera de Servicio,28.79,"0,56",187.79
+OT-2026-286,01/09/2026,Guayas,equipo critico,PREVENTIVO,operativo,1.36,10.26,457.67
+OT-2026-287,2026-01-26,Orellana,Generador Eléctrico,Preventivo,OPERATIVO,2.81,10.34,403.13
+OT-2026-288,2026-10-09,Orellana,equipo crítico ,Preventivo,Operativo,1.46,12.68,443.67
+OT-2026-289,2026-05-28,El Oro,Sistema Hidroneumático,Preventivo,Operativo,2.68,"9,19","314,79"
+OT-2026-290,2026-08-27,Azuay,Planta Ósmosis,Correctivo,Operativo,"11,84",76.85,646.29
+OT-2026-291,2026-01-04,Orellana,Sistema Hidroneumático,Preventivo,Operativo,2.66,6.28,53.47
+OT-2026-292,02/10/2026,Tungurahua,Equipo Crítico,Correctivo,Operativo,13.88,13.19,1309.81
+OT-2026-293,2026-05-24,Tungurahua,Sistema Hidroneumático,Correctivo,Operativo,15.48,10.92,"418,45"
+OT-2026-294,2026-08-20,Manabí,sistema hidroneumático ,Preventivo,Operativo,0.89,16.48,273.42
+OT-2026-295,2026-06-17,Pichincha,planta osmosis,Correctivo,Fuera de Servicio,31.87,null,317.01
+OT-2026-296,2026-06-09,Orellana,Sistema Hidroneumático,Correctivo,Operativo ,"5,21",14.02,250.36
+OT-2026-297,19/05/2026, Pichincha,sistema hidroneumático ,PREVENTIVO,Operativo,1.59,1.39,304.64
+OT-2026-298,2026-08-17,Azuay,Sistema Hidroneumático,Preventivo ,Operativo,3.15,16.65,280.51
+OT-2026-299,2026-04-29,Loja,Generador Eléctrico,Correctivo,OPERATIVO,16.61,12.14,504.75
+OT-2026-300,2026-06-28,Azuay,Generador Eléctrico,Preventivo,Operativo,"3,00",1.74,"120,92"
+OT-2026-013,2026-04-20,Tungurahua,Planta Ósmosis,Preventivo,Operativo,"1,87","5,49","622,75"
+OT-2026-088,2026-07-10,El Oro,Planta Ósmosis,Preventivo,Operativo,1.89,2.49,463.50
+OT-2026-215,2026-11-29,Orellana,Sistema Hidroneumático,Preventivo,En Alerta,8.44,6.12,225.75

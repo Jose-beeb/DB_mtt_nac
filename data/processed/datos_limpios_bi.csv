@@ -1,0 +1,301 @@
+﻿ID_Orden,Fecha_Reporte,Provincia,Pais,Ubicacion_Mapa,Tipo_Activo,Tipo_Mantenimiento,Estado,Horas_Parada,Tiempo_Respuesta_Hrs,Cumple_SLA_72h,Costo_USD
+OT-2026-001,2026-11-24,Orellana,Ecuador,"Orellana, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,0.86,10.83,Sí,260.53
+OT-2026-002,2026-05-23,Manabí,Ecuador,"Manabí, Ecuador",Planta Ósmosis,Correctivo,Operativo,8.76,13.86,Sí,486.55
+OT-2026-003,2026-10-10,Pichincha,Ecuador,"Pichincha, Ecuador",Tablero Eléctrico / UPS,Correctivo,Operativo,5.08,14.03,Sí,117.63
+OT-2026-004,2026-05-17,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Planta Ósmosis,Preventivo,Operativo,3.05,7.31,Sí,183.96
+OT-2026-005,2026-02-03,Pichincha,Ecuador,"Pichincha, Ecuador",Tablero Eléctrico / UPS,Correctivo,Operativo,12.49,8.53,Sí,331.53
+OT-2026-006,2026-03-12,Guayas,Ecuador,"Guayas, Ecuador",Planta Ósmosis,Correctivo,En Alerta,8.85,7.23,Sí,348.86
+OT-2026-007,2026-05-17,Manabí,Ecuador,"Manabí, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,2.09,5.11,Sí,322.56
+OT-2026-008,2026-10-04,Imbabura,Ecuador,"Imbabura, Ecuador",Tablero Eléctrico / UPS,Correctivo,Operativo,9.82,17.74,Sí,145.39
+OT-2026-009,2026-09-30,Manabí,Ecuador,"Manabí, Ecuador",Generador Eléctrico,Correctivo,Fuera de Servicio,21.56,16.76,Sí,635.73
+OT-2026-010,2026-05-07,Pichincha,Ecuador,"Pichincha, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,2.56,1.53,Sí,47.09
+OT-2026-011,2026-10-23,Guayas,Ecuador,"Guayas, Ecuador",Equipo Crítico,Correctivo,Operativo,3.55,8.67,Sí,745.75
+OT-2026-012,2026-10-02,El Oro,Ecuador,"El Oro, Ecuador",Equipo Crítico,Preventivo,Operativo,3.56,15.48,Sí,132.02
+OT-2026-013,2026-04-20,Tungurahua,Ecuador,"Tungurahua, Ecuador",Planta Ósmosis,Preventivo,Operativo,1.87,5.49,Sí,622.75
+OT-2026-014,2026-10-05,Orellana,Ecuador,"Orellana, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,2.26,17.31,Sí,293.14
+OT-2026-015,2026-11-14,Orellana,Ecuador,"Orellana, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.41,5.15,Sí,256.99
+OT-2026-016,2026-10-03,Pichincha,Ecuador,"Pichincha, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,0.74,8.17,Sí,116.09
+OT-2026-017,2026-02-23,Loja,Ecuador,"Loja, Ecuador",Generador Eléctrico,Preventivo,En Alerta,5.51,6.5,Sí,143.99
+OT-2026-018,2026-01-23,Orellana,Ecuador,"Orellana, Ecuador",Generador Eléctrico,Correctivo,Operativo,13.86,0.67,Sí,658.92
+OT-2026-019,2026-01-21,Tungurahua,Ecuador,"Tungurahua, Ecuador",Generador Eléctrico,Correctivo,Operativo,7.66,17.54,Sí,666.85
+OT-2026-020,2026-06-20,Manabí,Ecuador,"Manabí, Ecuador",Equipo Crítico,Correctivo,En Alerta,19.91,15.76,Sí,560.81
+OT-2026-021,2026-07-24,El Oro,Ecuador,"El Oro, Ecuador",Planta Ósmosis,Correctivo,Operativo,12.26,9.88,Sí,628.82
+OT-2026-022,2026-06-10,El Oro,Ecuador,"El Oro, Ecuador",Tablero Eléctrico / UPS,Preventivo,En Alerta,4.35,14.61,Sí,54.38
+OT-2026-023,2026-03-05,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,1.64,3.86,Sí,247.89
+OT-2026-024,2026-04-18,El Oro,Ecuador,"El Oro, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,2.05,14.39,Sí,258.9
+OT-2026-025,2026-05-01,Azuay,Ecuador,"Azuay, Ecuador",Generador Eléctrico,Correctivo,Operativo,2.74,13.95,Sí,1076.48
+OT-2026-026,2026-02-24,Manabí,Ecuador,"Manabí, Ecuador",Generador Eléctrico,Preventivo,Fuera de Servicio,12.8,8.49,Sí,93.9
+OT-2026-027,2026-09-16,El Oro,Ecuador,"El Oro, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,3.52,15.2,Sí,185.82
+OT-2026-028,2026-10-04,Orellana,Ecuador,"Orellana, Ecuador",Generador Eléctrico,Preventivo,Operativo,2.97,10.0,Sí,100.57
+OT-2026-029,2026-07-14,Guayas,Ecuador,"Guayas, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,3.62,13.36,Sí,288.2
+OT-2026-030,2026-03-26,Tungurahua,Ecuador,"Tungurahua, Ecuador",Generador Eléctrico,Correctivo,Operativo,16.51,1.97,Sí,697.77
+OT-2026-031,2026-05-23,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Equipo Crítico,Preventivo,Operativo,0.57,11.31,Sí,452.2
+OT-2026-032,2026-08-31,Azuay,Ecuador,"Azuay, Ecuador",Tablero Eléctrico / UPS,Correctivo,Operativo,6.1,17.37,Sí,314.0
+OT-2026-033,2026-07-12,El Oro,Ecuador,"El Oro, Ecuador",Generador Eléctrico,Preventivo,Operativo,2.7,15.38,Sí,118.51
+OT-2026-034,2026-08-04,Manabí,Ecuador,"Manabí, Ecuador",Planta Ósmosis,Preventivo,Operativo,3.62,3.58,Sí,354.35
+OT-2026-035,2026-06-15,Tungurahua,Ecuador,"Tungurahua, Ecuador",Planta Ósmosis,Preventivo,Operativo,3.13,6.39,Sí,417.66
+OT-2026-036,2026-10-12,Orellana,Ecuador,"Orellana, Ecuador",Generador Eléctrico,Preventivo,Operativo,2.21,11.8,Sí,430.89
+OT-2026-037,2026-06-26,El Oro,Ecuador,"El Oro, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.45,3.87,Sí,121.45
+OT-2026-038,2026-11-02,Pichincha,Ecuador,"Pichincha, Ecuador",Planta Ósmosis,Correctivo,Operativo,11.33,2.72,Sí,515.05
+OT-2026-039,2026-04-05,Imbabura,Ecuador,"Imbabura, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,15.15,11.52,Sí,317.82
+OT-2026-040,2026-04-26,Manabí,Ecuador,"Manabí, Ecuador",Equipo Crítico,Preventivo,Operativo,3.51,11.37,Sí,763.12
+OT-2026-041,2026-02-08,Pichincha,Ecuador,"Pichincha, Ecuador",Equipo Crítico,Preventivo,Operativo,1.52,12.8,Sí,239.72
+OT-2026-042,2026-10-06,Pichincha,Ecuador,"Pichincha, Ecuador",Generador Eléctrico,Correctivo,En Alerta,5.68,10.46,Sí,286.28
+OT-2026-043,2026-08-10,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,3.87,17.14,Sí,310.85
+OT-2026-044,2026-10-27,El Oro,Ecuador,"El Oro, Ecuador",Equipo Crítico,Correctivo,Operativo,11.33,3.31,Sí,592.2
+OT-2026-045,2026-07-26,Tungurahua,Ecuador,"Tungurahua, Ecuador",Planta Ósmosis,Correctivo,Operativo,8.61,13.74,Sí,381.1
+OT-2026-046,2026-11-19,Azuay,Ecuador,"Azuay, Ecuador",Generador Eléctrico,Correctivo,Operativo,2.22,15.22,Sí,520.12
+OT-2026-047,2026-08-30,Pichincha,Ecuador,"Pichincha, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,2.69,1.72,Sí,281.8
+OT-2026-048,2026-09-08,Tungurahua,Ecuador,"Tungurahua, Ecuador",Equipo Crítico,Preventivo,Operativo,2.43,6.13,Sí,454.97
+OT-2026-049,2026-07-17,Imbabura,Ecuador,"Imbabura, Ecuador",Generador Eléctrico,Preventivo,Operativo,2.26,15.8,Sí,350.93
+OT-2026-050,2026-05-16,El Oro,Ecuador,"El Oro, Ecuador",Equipo Crítico,Correctivo,En Alerta,18.54,13.08,Sí,1343.64
+OT-2026-051,2026-02-20,Manabí,Ecuador,"Manabí, Ecuador",Planta Ósmosis,Preventivo,Operativo,3.66,5.63,Sí,116.44
+OT-2026-052,2026-05-04,Guayas,Ecuador,"Guayas, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.39,81.85,No,122.73
+OT-2026-053,2026-05-09,Guayas,Ecuador,"Guayas, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,2.19,10.56,Sí,114.03
+OT-2026-054,2026-01-26,Loja,Ecuador,"Loja, Ecuador",Equipo Crítico,Correctivo,En Alerta,19.42,3.83,Sí,560.81
+OT-2026-055,2026-01-18,Guayas,Ecuador,"Guayas, Ecuador",Generador Eléctrico,Preventivo,Operativo,3.12,9.94,Sí,153.6
+OT-2026-056,2026-06-23,Manabí,Ecuador,"Manabí, Ecuador",Equipo Crítico,Correctivo,Operativo,17.46,17.65,Sí,1344.76
+OT-2026-057,2026-05-15,Guayas,Ecuador,"Guayas, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,0.59,16.52,Sí,302.31
+OT-2026-058,2026-09-10,Orellana,Ecuador,"Orellana, Ecuador",Generador Eléctrico,Correctivo,Operativo,9.26,17.05,Sí,773.69
+OT-2026-059,2026-01-17,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Generador Eléctrico,Preventivo,Fuera de Servicio,21.83,17.61,Sí,117.29
+OT-2026-060,2026-01-26,Manabí,Ecuador,"Manabí, Ecuador",Generador Eléctrico,Correctivo,En Alerta,9.05,14.73,Sí,927.6
+OT-2026-061,2026-03-31,Orellana,Ecuador,"Orellana, Ecuador",Planta Ósmosis,Preventivo,Operativo,3.26,75.92,No,428.59
+OT-2026-062,2026-11-11,Orellana,Ecuador,"Orellana, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,0.61,7.96,Sí,363.54
+OT-2026-063,2026-11-02,Guayas,Ecuador,"Guayas, Ecuador",Equipo Crítico,Preventivo,Operativo,3.28,15.86,Sí,158.95
+OT-2026-064,2026-06-10,El Oro,Ecuador,"El Oro, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,3.73,2.13,Sí,64.54
+OT-2026-065,2026-08-05,Tungurahua,Ecuador,"Tungurahua, Ecuador",Planta Ósmosis,Correctivo,Operativo,7.63,11.99,Sí,837.01
+OT-2026-066,2026-11-15,Azuay,Ecuador,"Azuay, Ecuador",Tablero Eléctrico / UPS,Preventivo,Fuera de Servicio,12.65,8.9,Sí,126.65
+OT-2026-067,2026-07-12,El Oro,Ecuador,"El Oro, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,1.64,15.96,Sí,318.95
+OT-2026-068,2026-02-28,El Oro,Ecuador,"El Oro, Ecuador",Planta Ósmosis,Preventivo,Operativo,2.2,77.35,No,473.6
+OT-2026-069,2026-08-09,Pichincha,Ecuador,"Pichincha, Ecuador",Equipo Crítico,Preventivo,Operativo,2.46,7.45,Sí,540.95
+OT-2026-070,2026-02-28,El Oro,Ecuador,"El Oro, Ecuador",Sistema Hidroneumático,Preventivo,Fuera de Servicio,14.62,2.35,Sí,245.68
+OT-2026-071,2026-09-29,Guayas,Ecuador,"Guayas, Ecuador",Sistema Hidroneumático,Preventivo,Fuera de Servicio,10.61,3.54,Sí,87.98
+OT-2026-072,2026-11-16,El Oro,Ecuador,"El Oro, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,2.05,1.48,Sí,133.12
+OT-2026-073,2026-09-17,El Oro,Ecuador,"El Oro, Ecuador",Tablero Eléctrico / UPS,Preventivo,En Alerta,8.69,6.13,Sí,185.71
+OT-2026-074,2026-01-21,Pichincha,Ecuador,"Pichincha, Ecuador",Equipo Crítico,Correctivo,Operativo,11.76,7.28,Sí,652.0
+OT-2026-075,2026-11-05,Tungurahua,Ecuador,"Tungurahua, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,3.71,12.09,Sí,135.28
+OT-2026-076,2026-09-27,Orellana,Ecuador,"Orellana, Ecuador",Equipo Crítico,Preventivo,Operativo,1.58,11.31,Sí,736.31
+OT-2026-077,2026-11-13,Orellana,Ecuador,"Orellana, Ecuador",Equipo Crítico,Preventivo,Operativo,2.92,13.12,Sí,511.07
+OT-2026-078,2026-06-08,Imbabura,Ecuador,"Imbabura, Ecuador",Equipo Crítico,Correctivo,Operativo,12.85,13.97,Sí,940.31
+OT-2026-079,2026-09-04,Tungurahua,Ecuador,"Tungurahua, Ecuador",Tablero Eléctrico / UPS,Correctivo,Operativo,10.25,3.31,Sí,153.79
+OT-2026-080,2026-07-22,Guayas,Ecuador,"Guayas, Ecuador",Generador Eléctrico,Preventivo,Operativo,1.29,13.01,Sí,221.69
+OT-2026-081,2026-01-03,Loja,Ecuador,"Loja, Ecuador",Planta Ósmosis,Preventivo,En Alerta,6.06,5.54,Sí,508.16
+OT-2026-082,2026-11-20,Guayas,Ecuador,"Guayas, Ecuador",Generador Eléctrico,Correctivo,Operativo,2.03,3.78,Sí,383.88
+OT-2026-083,2026-01-23,Azuay,Ecuador,"Azuay, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,3.26,11.49,Sí,145.34
+OT-2026-084,2026-09-03,Azuay,Ecuador,"Azuay, Ecuador",Generador Eléctrico,Preventivo,En Alerta,3.32,1.23,Sí,209.68
+OT-2026-085,2026-01-25,Tungurahua,Ecuador,"Tungurahua, Ecuador",Sistema Hidroneumático,Preventivo,En Alerta,5.23,6.43,Sí,161.41
+OT-2026-086,2026-04-03,Guayas,Ecuador,"Guayas, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,1.53,3.42,Sí,174.76
+OT-2026-087,2026-01-30,Orellana,Ecuador,"Orellana, Ecuador",Equipo Crítico,Preventivo,En Alerta,2.69,14.17,Sí,737.42
+OT-2026-088,2026-07-10,El Oro,Ecuador,"El Oro, Ecuador",Planta Ósmosis,Preventivo,Operativo,1.89,2.49,Sí,463.5
+OT-2026-089,2026-05-27,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Equipo Crítico,Preventivo,Operativo,0.76,17.95,Sí,199.13
+OT-2026-090,2026-03-22,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Generador Eléctrico,Correctivo,Operativo,3.94,14.33,Sí,320.15
+OT-2026-091,2026-09-03,Guayas,Ecuador,"Guayas, Ecuador",Equipo Crítico,Correctivo,Operativo,17.56,12.4,Sí,1040.7
+OT-2026-092,2026-01-29,Manabí,Ecuador,"Manabí, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.63,16.97,Sí,269.82
+OT-2026-093,2026-09-15,Azuay,Ecuador,"Azuay, Ecuador",Tablero Eléctrico / UPS,Correctivo,Operativo,12.54,15.24,Sí,544.74
+OT-2026-094,2026-11-13,Azuay,Ecuador,"Azuay, Ecuador",Equipo Crítico,Correctivo,Operativo,12.27,14.63,Sí,565.72
+OT-2026-095,2026-06-13,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,7.93,8.66,Sí,412.94
+OT-2026-096,2026-06-17,Loja,Ecuador,"Loja, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,3.99,9.2,Sí,180.84
+OT-2026-097,2026-08-29,Pichincha,Ecuador,"Pichincha, Ecuador",Planta Ósmosis,Correctivo,Operativo,16.12,6.9,Sí,1011.73
+OT-2026-098,2026-11-16,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Planta Ósmosis,Preventivo,Operativo,1.81,6.9,Sí,657.4
+OT-2026-099,2026-09-21,Orellana,Ecuador,"Orellana, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,2.66,9.38,Sí,313.0
+OT-2026-100,2026-06-07,Manabí,Ecuador,"Manabí, Ecuador",Planta Ósmosis,Preventivo,Operativo,2.79,4.48,Sí,648.93
+OT-2026-101,2026-02-26,Pichincha,Ecuador,"Pichincha, Ecuador",Equipo Crítico,Preventivo,Operativo,2.92,16.61,Sí,363.16
+OT-2026-102,2026-03-30,Guayas,Ecuador,"Guayas, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,3.2,12.63,Sí,273.58
+OT-2026-103,2026-04-17,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Equipo Crítico,Preventivo,Operativo,3.77,2.63,Sí,628.83
+OT-2026-104,2026-02-10,El Oro,Ecuador,"El Oro, Ecuador",Equipo Crítico,Correctivo,Operativo,5.42,10.34,Sí,1299.82
+OT-2026-105,2026-07-31,El Oro,Ecuador,"El Oro, Ecuador",Equipo Crítico,Preventivo,En Alerta,6.17,16.86,Sí,459.74
+OT-2026-106,2026-10-21,Pichincha,Ecuador,"Pichincha, Ecuador",Planta Ósmosis,Correctivo,Operativo,16.12,7.31,Sí,367.32
+OT-2026-107,2026-06-21,Pichincha,Ecuador,"Pichincha, Ecuador",Tablero Eléctrico / UPS,Preventivo,En Alerta,3.33,6.29,Sí,203.36
+OT-2026-108,2026-11-24,Tungurahua,Ecuador,"Tungurahua, Ecuador",Equipo Crítico,Preventivo,Operativo,2.84,6.16,Sí,560.81
+OT-2026-109,2026-07-04,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Planta Ósmosis,Correctivo,Operativo,4.56,16.04,Sí,963.33
+OT-2026-110,2026-08-21,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,3.69,14.95,Sí,285.38
+OT-2026-111,2026-02-27,Orellana,Ecuador,"Orellana, Ecuador",Tablero Eléctrico / UPS,Correctivo,Operativo,10.59,8.23,Sí,179.94
+OT-2026-112,2026-10-16,Orellana,Ecuador,"Orellana, Ecuador",Equipo Crítico,Correctivo,Operativo,2.35,11.31,Sí,499.22
+OT-2026-113,2026-03-11,Manabí,Ecuador,"Manabí, Ecuador",Equipo Crítico,Preventivo,En Alerta,4.96,17.37,Sí,712.81
+OT-2026-114,2026-06-02,Guayas,Ecuador,"Guayas, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.3,8.9,Sí,189.24
+OT-2026-115,2026-11-01,Orellana,Ecuador,"Orellana, Ecuador",Tablero Eléctrico / UPS,Correctivo,En Alerta,9.11,13.7,Sí,101.02
+OT-2026-116,2026-05-02,Pichincha,Ecuador,"Pichincha, Ecuador",Generador Eléctrico,Correctivo,Operativo,8.62,10.85,Sí,391.8
+OT-2026-117,2026-06-13,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Equipo Crítico,Preventivo,Operativo,3.14,5.76,Sí,406.73
+OT-2026-118,2026-04-15,El Oro,Ecuador,"El Oro, Ecuador",Planta Ósmosis,Correctivo,En Alerta,5.43,12.29,Sí,1008.31
+OT-2026-119,2026-06-20,Pichincha,Ecuador,"Pichincha, Ecuador",Planta Ósmosis,Preventivo,Operativo,3.1,16.5,Sí,519.46
+OT-2026-120,2026-06-07,Pichincha,Ecuador,"Pichincha, Ecuador",Tablero Eléctrico / UPS,Correctivo,Operativo,14.85,6.1,Sí,545.9
+OT-2026-121,2026-08-02,Pichincha,Ecuador,"Pichincha, Ecuador",Generador Eléctrico,Preventivo,Operativo,3.42,12.48,Sí,307.67
+OT-2026-122,2026-10-07,Guayas,Ecuador,"Guayas, Ecuador",Tablero Eléctrico / UPS,Correctivo,Fuera de Servicio,17.72,1.35,Sí,622.43
+OT-2026-123,2026-11-12,Loja,Ecuador,"Loja, Ecuador",Equipo Crítico,Preventivo,Operativo,1.94,9.88,Sí,91.54
+OT-2026-124,2026-05-04,Pichincha,Ecuador,"Pichincha, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,3.28,8.53,Sí,203.07
+OT-2026-125,2026-07-14,El Oro,Ecuador,"El Oro, Ecuador",Equipo Crítico,Preventivo,Operativo,1.1,14.23,Sí,424.9
+OT-2026-126,2026-05-19,Orellana,Ecuador,"Orellana, Ecuador",Planta Ósmosis,Correctivo,Operativo,10.69,15.38,Sí,930.67
+OT-2026-127,2026-07-19,Azuay,Ecuador,"Azuay, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,0.99,9.26,Sí,360.27
+OT-2026-128,2026-01-16,Azuay,Ecuador,"Azuay, Ecuador",Equipo Crítico,Preventivo,Operativo,3.79,12.06,Sí,377.98
+OT-2026-129,2026-07-04,Orellana,Ecuador,"Orellana, Ecuador",Planta Ósmosis,Correctivo,Operativo,14.18,8.04,Sí,281.41
+OT-2026-130,2026-05-30,El Oro,Ecuador,"El Oro, Ecuador",Planta Ósmosis,Correctivo,Operativo,17.88,12.49,Sí,445.52
+OT-2026-131,2026-05-07,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Equipo Crítico,Preventivo,Operativo,0.87,6.31,Sí,290.21
+OT-2026-132,2026-06-14,Azuay,Ecuador,"Azuay, Ecuador",Generador Eléctrico,Preventivo,Operativo,1.89,11.58,Sí,221.91
+OT-2026-133,2026-10-07,Pichincha,Ecuador,"Pichincha, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,3.8,15.05,Sí,107.93
+OT-2026-134,2026-11-03,Guayas,Ecuador,"Guayas, Ecuador",Equipo Crítico,Preventivo,Fuera de Servicio,10.2,12.78,Sí,560.81
+OT-2026-135,2026-11-28,El Oro,Ecuador,"El Oro, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,2.17,9.58,Sí,233.91
+OT-2026-136,2026-01-13,Guayas,Ecuador,"Guayas, Ecuador",Sistema Hidroneumático,Preventivo,Fuera de Servicio,9.46,8.47,Sí,318.74
+OT-2026-137,2026-06-25,Azuay,Ecuador,"Azuay, Ecuador",Generador Eléctrico,Correctivo,Operativo,10.26,7.96,Sí,659.15
+OT-2026-138,2026-08-19,Azuay,Ecuador,"Azuay, Ecuador",Equipo Crítico,Preventivo,Operativo,1.47,10.6,Sí,565.59
+OT-2026-139,2026-06-10,Azuay,Ecuador,"Azuay, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.73,12.29,Sí,188.35
+OT-2026-140,2026-03-14,Guayas,Ecuador,"Guayas, Ecuador",Equipo Crítico,Preventivo,Operativo,1.98,16.59,Sí,415.8
+OT-2026-141,2026-09-06,Orellana,Ecuador,"Orellana, Ecuador",Equipo Crítico,Correctivo,Operativo,9.92,15.2,Sí,1099.84
+OT-2026-142,2026-10-17,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Equipo Crítico,Preventivo,Operativo,0.9,6.92,Sí,614.83
+OT-2026-143,2026-01-17,El Oro,Ecuador,"El Oro, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,15.84,4.17,Sí,150.38
+OT-2026-144,2026-01-31,Guayas,Ecuador,"Guayas, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.63,5.18,Sí,268.11
+OT-2026-145,2026-03-09,Pichincha,Ecuador,"Pichincha, Ecuador",Sistema Hidroneumático,Correctivo,En Alerta,16.71,7.75,Sí,370.27
+OT-2026-146,2026-09-07,El Oro,Ecuador,"El Oro, Ecuador",Planta Ósmosis,Correctivo,En Alerta,7.66,15.38,Sí,1297.47
+OT-2026-147,2026-03-08,Guayas,Ecuador,"Guayas, Ecuador",Equipo Crítico,Correctivo,En Alerta,18.33,0.78,Sí,208.14
+OT-2026-148,2026-05-21,Orellana,Ecuador,"Orellana, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,3.66,5.85,Sí,93.17
+OT-2026-149,2026-08-16,Orellana,Ecuador,"Orellana, Ecuador",Sistema Hidroneumático,Correctivo,Fuera de Servicio,16.03,13.29,Sí,159.12
+OT-2026-150,2026-02-05,Guayas,Ecuador,"Guayas, Ecuador",Planta Ósmosis,Preventivo,Operativo,1.73,16.6,Sí,212.51
+OT-2026-151,2026-08-08,Pichincha,Ecuador,"Pichincha, Ecuador",Generador Eléctrico,Preventivo,Operativo,1.37,5.49,Sí,356.08
+OT-2026-152,2026-05-03,Guayas,Ecuador,"Guayas, Ecuador",Planta Ósmosis,Preventivo,Operativo,0.75,76.97,No,601.02
+OT-2026-153,2026-02-07,Orellana,Ecuador,"Orellana, Ecuador",Planta Ósmosis,Preventivo,Operativo,3.73,5.51,Sí,635.49
+OT-2026-154,2026-02-10,Guayas,Ecuador,"Guayas, Ecuador",Generador Eléctrico,Correctivo,Operativo,7.23,11.87,Sí,692.5
+OT-2026-155,2026-11-10,Azuay,Ecuador,"Azuay, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,4.81,0.7,Sí,88.48
+OT-2026-156,2026-03-02,Manabí,Ecuador,"Manabí, Ecuador",Planta Ósmosis,Preventivo,Operativo,2.33,11.48,Sí,241.2
+OT-2026-157,2026-03-01,Pichincha,Ecuador,"Pichincha, Ecuador",Tablero Eléctrico / UPS,Preventivo,En Alerta,3.36,3.63,Sí,54.9
+OT-2026-158,2026-03-03,Guayas,Ecuador,"Guayas, Ecuador",Planta Ósmosis,Preventivo,En Alerta,5.27,5.44,Sí,638.6
+OT-2026-159,2026-07-08,Azuay,Ecuador,"Azuay, Ecuador",Equipo Crítico,Correctivo,En Alerta,18.7,16.82,Sí,907.0
+OT-2026-160,2026-02-23,Pichincha,Ecuador,"Pichincha, Ecuador",Generador Eléctrico,Preventivo,Fuera de Servicio,14.94,75.55,No,137.77
+OT-2026-161,2026-07-21,Orellana,Ecuador,"Orellana, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,0.96,16.71,Sí,134.5
+OT-2026-162,2026-02-25,Pichincha,Ecuador,"Pichincha, Ecuador",Generador Eléctrico,Preventivo,Operativo,0.92,8.41,Sí,240.54
+OT-2026-163,2026-03-17,Orellana,Ecuador,"Orellana, Ecuador",Generador Eléctrico,Correctivo,Operativo,2.78,3.54,Sí,414.68
+OT-2026-164,2026-02-01,Manabí,Ecuador,"Manabí, Ecuador",Generador Eléctrico,Preventivo,En Alerta,6.02,5.03,Sí,370.02
+OT-2026-165,2026-03-04,Orellana,Ecuador,"Orellana, Ecuador",Equipo Crítico,Preventivo,Fuera de Servicio,16.95,7.97,Sí,579.86
+OT-2026-166,2026-09-13,El Oro,Ecuador,"El Oro, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.84,14.45,Sí,175.83
+OT-2026-167,2026-10-17,Guayas,Ecuador,"Guayas, Ecuador",Equipo Crítico,Preventivo,Operativo,2.59,5.42,Sí,100.22
+OT-2026-168,2026-10-01,Manabí,Ecuador,"Manabí, Ecuador",Planta Ósmosis,Correctivo,Fuera de Servicio,11.33,17.85,Sí,1309.75
+OT-2026-169,2026-03-14,Guayas,Ecuador,"Guayas, Ecuador",Generador Eléctrico,Correctivo,En Alerta,19.41,73.62,No,649.69
+OT-2026-170,2026-06-15,Orellana,Ecuador,"Orellana, Ecuador",Generador Eléctrico,Preventivo,Fuera de Servicio,24.7,7.04,Sí,472.92
+OT-2026-171,2026-09-07,Azuay,Ecuador,"Azuay, Ecuador",Generador Eléctrico,Correctivo,Operativo,11.33,12.15,Sí,718.84
+OT-2026-172,2026-10-18,Orellana,Ecuador,"Orellana, Ecuador",Tablero Eléctrico / UPS,Preventivo,En Alerta,4.16,6.3,Sí,247.25
+OT-2026-173,2026-08-17,Orellana,Ecuador,"Orellana, Ecuador",Generador Eléctrico,Preventivo,Operativo,1.4,77.25,No,121.42
+OT-2026-174,2026-10-23,Azuay,Ecuador,"Azuay, Ecuador",Generador Eléctrico,Preventivo,Operativo,3.46,17.15,Sí,210.38
+OT-2026-175,2026-08-09,Loja,Ecuador,"Loja, Ecuador",Generador Eléctrico,Preventivo,Operativo,0.69,7.66,Sí,227.6
+OT-2026-176,2026-09-09,Pichincha,Ecuador,"Pichincha, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,3.38,2.2,Sí,226.9
+OT-2026-177,2026-10-06,El Oro,Ecuador,"El Oro, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,9.13,4.46,Sí,236.61
+OT-2026-178,2026-07-18,Manabí,Ecuador,"Manabí, Ecuador",Equipo Crítico,Correctivo,Operativo,16.98,5.73,Sí,943.51
+OT-2026-179,2026-08-18,Pichincha,Ecuador,"Pichincha, Ecuador",Generador Eléctrico,Correctivo,En Alerta,9.96,17.95,Sí,534.98
+OT-2026-180,2026-06-16,Tungurahua,Ecuador,"Tungurahua, Ecuador",Tablero Eléctrico / UPS,Preventivo,En Alerta,6.86,7.75,Sí,241.87
+OT-2026-181,2026-09-06,Guayas,Ecuador,"Guayas, Ecuador",Equipo Crítico,Preventivo,Operativo,1.0,11.31,Sí,499.97
+OT-2026-182,2026-09-09,Tungurahua,Ecuador,"Tungurahua, Ecuador",Planta Ósmosis,Correctivo,Operativo,6.81,6.12,Sí,1030.67
+OT-2026-183,2026-01-29,Guayas,Ecuador,"Guayas, Ecuador",Generador Eléctrico,Preventivo,Operativo,1.91,10.45,Sí,441.53
+OT-2026-184,2026-09-16,El Oro,Ecuador,"El Oro, Ecuador",Planta Ósmosis,Correctivo,Operativo,9.82,7.31,Sí,683.05
+OT-2026-185,2026-10-20,Manabí,Ecuador,"Manabí, Ecuador",Generador Eléctrico,Correctivo,Operativo,11.33,0.85,Sí,385.93
+OT-2026-186,2026-11-26,Pichincha,Ecuador,"Pichincha, Ecuador",Equipo Crítico,Correctivo,Operativo,5.49,11.41,Sí,565.79
+OT-2026-187,2026-09-04,Orellana,Ecuador,"Orellana, Ecuador",Sistema Hidroneumático,Correctivo,En Alerta,11.64,3.12,Sí,501.26
+OT-2026-188,2026-09-12,Imbabura,Ecuador,"Imbabura, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,13.79,14.78,Sí,425.57
+OT-2026-189,2026-03-29,Tungurahua,Ecuador,"Tungurahua, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,0.95,13.85,Sí,123.8
+OT-2026-190,2026-10-27,Pichincha,Ecuador,"Pichincha, Ecuador",Planta Ósmosis,Preventivo,En Alerta,3.9,9.26,Sí,632.97
+OT-2026-191,2026-08-23,Pichincha,Ecuador,"Pichincha, Ecuador",Generador Eléctrico,Correctivo,Operativo,12.1,0.58,Sí,296.81
+OT-2026-192,2026-11-21,El Oro,Ecuador,"El Oro, Ecuador",Equipo Crítico,Correctivo,Operativo,2.6,0.75,Sí,422.38
+OT-2026-193,2026-03-08,Orellana,Ecuador,"Orellana, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,3.38,13.24,Sí,136.62
+OT-2026-194,2026-07-26,Orellana,Ecuador,"Orellana, Ecuador",Generador Eléctrico,Correctivo,Operativo,13.75,6.92,Sí,695.64
+OT-2026-195,2026-01-11,Orellana,Ecuador,"Orellana, Ecuador",Planta Ósmosis,Preventivo,Operativo,2.42,12.67,Sí,362.78
+OT-2026-196,2026-02-23,Guayas,Ecuador,"Guayas, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,0.87,5.1,Sí,104.36
+OT-2026-197,2026-06-19,Pichincha,Ecuador,"Pichincha, Ecuador",Planta Ósmosis,Correctivo,En Alerta,17.11,9.45,Sí,943.42
+OT-2026-198,2026-01-21,Tungurahua,Ecuador,"Tungurahua, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,13.82,1.3,Sí,137.14
+OT-2026-199,2026-06-25,Pichincha,Ecuador,"Pichincha, Ecuador",Equipo Crítico,Preventivo,Operativo,3.42,7.88,Sí,556.03
+OT-2026-200,2026-08-13,Pichincha,Ecuador,"Pichincha, Ecuador",Equipo Crítico,Correctivo,Operativo,15.8,11.31,Sí,1372.41
+OT-2026-201,2026-10-23,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Generador Eléctrico,Correctivo,Operativo,7.41,2.17,Sí,631.32
+OT-2026-202,2026-01-28,Orellana,Ecuador,"Orellana, Ecuador",Generador Eléctrico,Preventivo,Operativo,2.24,6.11,Sí,148.73
+OT-2026-203,2026-10-21,El Oro,Ecuador,"El Oro, Ecuador",Equipo Crítico,Preventivo,Operativo,2.24,7.72,Sí,530.83
+OT-2026-204,2026-08-22,Imbabura,Ecuador,"Imbabura, Ecuador",Sistema Hidroneumático,Correctivo,En Alerta,20.35,13.04,Sí,277.2
+OT-2026-205,2026-09-25,El Oro,Ecuador,"El Oro, Ecuador",Planta Ósmosis,Preventivo,Operativo,0.99,2.37,Sí,502.19
+OT-2026-206,2026-08-01,Orellana,Ecuador,"Orellana, Ecuador",Tablero Eléctrico / UPS,Preventivo,En Alerta,5.62,0.58,Sí,230.94
+OT-2026-207,2026-03-30,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Generador Eléctrico,Preventivo,Operativo,2.62,7.83,Sí,223.2
+OT-2026-208,2026-11-05,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,3.51,11.57,Sí,270.65
+OT-2026-209,2026-10-05,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Sistema Hidroneumático,Correctivo,En Alerta,16.71,12.3,Sí,425.44
+OT-2026-210,2026-01-29,Pichincha,Ecuador,"Pichincha, Ecuador",Generador Eléctrico,Correctivo,Operativo,4.34,4.07,Sí,185.92
+OT-2026-211,2026-07-19,Pichincha,Ecuador,"Pichincha, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,8.11,12.49,Sí,327.19
+OT-2026-212,2026-11-28,El Oro,Ecuador,"El Oro, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,3.22,3.6,Sí,352.43
+OT-2026-213,2026-10-27,Tungurahua,Ecuador,"Tungurahua, Ecuador",Planta Ósmosis,Preventivo,Operativo,1.04,1.39,Sí,178.38
+OT-2026-214,2026-04-23,Imbabura,Ecuador,"Imbabura, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.96,4.37,Sí,214.0
+OT-2026-215,2026-11-29,Orellana,Ecuador,"Orellana, Ecuador",Sistema Hidroneumático,Preventivo,En Alerta,8.44,6.12,Sí,225.75
+OT-2026-216,2026-09-18,El Oro,Ecuador,"El Oro, Ecuador",Planta Ósmosis,Preventivo,Operativo,1.62,17.5,Sí,137.35
+OT-2026-217,2026-04-16,Guayas,Ecuador,"Guayas, Ecuador",Equipo Crítico,Correctivo,Fuera de Servicio,28.22,2.03,Sí,358.64
+OT-2026-218,2026-01-09,El Oro,Ecuador,"El Oro, Ecuador",Planta Ósmosis,Preventivo,Operativo,2.66,7.31,Sí,524.68
+OT-2026-219,2026-03-11,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.54,15.67,Sí,327.38
+OT-2026-220,2026-06-06,Pichincha,Ecuador,"Pichincha, Ecuador",Sistema Hidroneumático,Preventivo,En Alerta,5.4,4.92,Sí,86.45
+OT-2026-221,2026-05-29,Azuay,Ecuador,"Azuay, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,2.21,11.97,Sí,141.28
+OT-2026-222,2026-07-06,Manabí,Ecuador,"Manabí, Ecuador",Equipo Crítico,Preventivo,Operativo,3.25,5.34,Sí,571.42
+OT-2026-223,2026-11-27,Azuay,Ecuador,"Azuay, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,10.62,1.84,Sí,245.68
+OT-2026-224,2026-10-06,Tungurahua,Ecuador,"Tungurahua, Ecuador",Tablero Eléctrico / UPS,Preventivo,En Alerta,6.64,5.59,Sí,112.35
+OT-2026-225,2026-03-26,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Generador Eléctrico,Preventivo,Operativo,3.82,10.4,Sí,383.88
+OT-2026-226,2026-07-04,El Oro,Ecuador,"El Oro, Ecuador",Equipo Crítico,Correctivo,Operativo,12.38,11.59,Sí,288.1
+OT-2026-227,2026-02-09,Guayas,Ecuador,"Guayas, Ecuador",Equipo Crítico,Correctivo,Operativo,8.49,14.37,Sí,1284.86
+OT-2026-228,2026-11-05,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Planta Ósmosis,Correctivo,Operativo,7.28,8.88,Sí,294.38
+OT-2026-229,2026-10-21,Pichincha,Ecuador,"Pichincha, Ecuador",Generador Eléctrico,Preventivo,Operativo,3.85,0.83,Sí,355.29
+OT-2026-230,2026-07-30,Azuay,Ecuador,"Azuay, Ecuador",Tablero Eléctrico / UPS,Correctivo,Operativo,12.55,6.5,Sí,245.53
+OT-2026-231,2026-08-03,Manabí,Ecuador,"Manabí, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,2.65,9.31,Sí,52.65
+OT-2026-232,2026-08-04,El Oro,Ecuador,"El Oro, Ecuador",Planta Ósmosis,Correctivo,Operativo,17.01,6.63,Sí,725.12
+OT-2026-233,2026-02-12,Pichincha,Ecuador,"Pichincha, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,2.98,2.56,Sí,295.77
+OT-2026-234,2026-10-02,El Oro,Ecuador,"El Oro, Ecuador",Sistema Hidroneumático,Preventivo,Fuera de Servicio,17.83,3.63,Sí,104.27
+OT-2026-235,2026-03-02,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Equipo Crítico,Correctivo,Fuera de Servicio,23.75,11.25,Sí,853.65
+OT-2026-236,2026-05-15,Pichincha,Ecuador,"Pichincha, Ecuador",Planta Ósmosis,Preventivo,Operativo,3.76,5.51,Sí,320.37
+OT-2026-237,2026-01-18,Manabí,Ecuador,"Manabí, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.09,0.51,Sí,51.68
+OT-2026-238,2026-02-16,Guayas,Ecuador,"Guayas, Ecuador",Tablero Eléctrico / UPS,Correctivo,Operativo,17.41,3.9,Sí,253.39
+OT-2026-239,2026-09-20,Imbabura,Ecuador,"Imbabura, Ecuador",Tablero Eléctrico / UPS,Correctivo,Operativo,11.33,13.97,Sí,705.73
+OT-2026-240,2026-04-23,Azuay,Ecuador,"Azuay, Ecuador",Generador Eléctrico,Correctivo,Operativo,7.65,5.11,Sí,643.44
+OT-2026-241,2026-10-21,Pichincha,Ecuador,"Pichincha, Ecuador",Generador Eléctrico,Preventivo,Operativo,3.07,4.05,Sí,485.43
+OT-2026-242,2026-10-05,Imbabura,Ecuador,"Imbabura, Ecuador",Equipo Crítico,Preventivo,Operativo,3.64,5.31,Sí,687.88
+OT-2026-243,2026-07-21,Tungurahua,Ecuador,"Tungurahua, Ecuador",Generador Eléctrico,Preventivo,Operativo,2.31,80.42,No,220.25
+OT-2026-244,2026-07-07,Pichincha,Ecuador,"Pichincha, Ecuador",Equipo Crítico,Preventivo,Operativo,1.8,3.65,Sí,669.49
+OT-2026-245,2026-03-18,Guayas,Ecuador,"Guayas, Ecuador",Planta Ósmosis,Preventivo,Operativo,3.98,13.11,Sí,578.4
+OT-2026-246,2026-09-01,Manabí,Ecuador,"Manabí, Ecuador",Planta Ósmosis,Preventivo,Operativo,1.76,5.01,Sí,412.2
+OT-2026-247,2026-05-26,El Oro,Ecuador,"El Oro, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,3.61,11.55,Sí,163.47
+OT-2026-248,2026-06-25,Pichincha,Ecuador,"Pichincha, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,11.69,14.17,Sí,314.71
+OT-2026-249,2026-05-09,Loja,Ecuador,"Loja, Ecuador",Planta Ósmosis,Preventivo,Operativo,0.83,1.44,Sí,628.66
+OT-2026-250,2026-05-07,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Equipo Crítico,Correctivo,Operativo,15.42,15.56,Sí,183.89
+OT-2026-251,2026-04-01,Azuay,Ecuador,"Azuay, Ecuador",Equipo Crítico,Correctivo,Operativo,11.02,5.92,Sí,560.81
+OT-2026-252,2026-06-26,Pichincha,Ecuador,"Pichincha, Ecuador",Tablero Eléctrico / UPS,Preventivo,Fuera de Servicio,9.97,5.63,Sí,194.57
+OT-2026-253,2026-07-13,Pichincha,Ecuador,"Pichincha, Ecuador",Planta Ósmosis,Preventivo,Operativo,3.18,12.48,Sí,613.22
+OT-2026-254,2026-11-13,Guayas,Ecuador,"Guayas, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.03,83.7,No,354.19
+OT-2026-255,2026-09-13,Imbabura,Ecuador,"Imbabura, Ecuador",Equipo Crítico,Correctivo,Operativo,3.28,11.31,Sí,1191.8
+OT-2026-256,2026-08-15,Pichincha,Ecuador,"Pichincha, Ecuador",Planta Ósmosis,Preventivo,Operativo,0.83,7.31,Sí,472.95
+OT-2026-257,2026-06-02,Pichincha,Ecuador,"Pichincha, Ecuador",Planta Ósmosis,Correctivo,Operativo,3.81,3.43,Sí,901.24
+OT-2026-258,2026-05-08,Pichincha,Ecuador,"Pichincha, Ecuador",Planta Ósmosis,Correctivo,Operativo,17.51,6.72,Sí,1049.17
+OT-2026-259,2026-04-09,Orellana,Ecuador,"Orellana, Ecuador",Equipo Crítico,Preventivo,Operativo,3.65,5.66,Sí,414.86
+OT-2026-260,2026-10-11,Pichincha,Ecuador,"Pichincha, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.42,80.02,No,158.94
+OT-2026-261,2026-07-18,Pichincha,Ecuador,"Pichincha, Ecuador",Equipo Crítico,Correctivo,Operativo,6.53,2.18,Sí,716.09
+OT-2026-262,2026-09-08,Guayas,Ecuador,"Guayas, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,2.62,4.15,Sí,62.96
+OT-2026-263,2026-01-30,Manabí,Ecuador,"Manabí, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,3.42,9.59,Sí,67.68
+OT-2026-264,2026-08-01,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,2.83,3.66,Sí,326.03
+OT-2026-265,2026-06-16,Tungurahua,Ecuador,"Tungurahua, Ecuador",Equipo Crítico,Correctivo,Operativo,13.61,4.24,Sí,993.35
+OT-2026-266,2026-11-02,Orellana,Ecuador,"Orellana, Ecuador",Generador Eléctrico,Correctivo,Operativo,6.81,0.88,Sí,383.88
+OT-2026-267,2026-03-21,Orellana,Ecuador,"Orellana, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,6.1,10.46,Sí,258.48
+OT-2026-268,2026-11-01,Azuay,Ecuador,"Azuay, Ecuador",Planta Ósmosis,Correctivo,Operativo,3.26,6.59,Sí,522.07
+OT-2026-269,2026-07-15,Orellana,Ecuador,"Orellana, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,1.02,1.38,Sí,202.78
+OT-2026-270,2026-03-09,El Oro,Ecuador,"El Oro, Ecuador",Equipo Crítico,Preventivo,Operativo,1.9,14.04,Sí,138.7
+OT-2026-271,2026-05-05,Orellana,Ecuador,"Orellana, Ecuador",Equipo Crítico,Preventivo,Fuera de Servicio,14.43,6.11,Sí,543.51
+OT-2026-272,2026-04-30,Pichincha,Ecuador,"Pichincha, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,0.8,11.37,Sí,260.22
+OT-2026-273,2026-05-13,Guayas,Ecuador,"Guayas, Ecuador",Tablero Eléctrico / UPS,Correctivo,Operativo,13.18,8.9,Sí,84.06
+OT-2026-274,2026-07-04,Tungurahua,Ecuador,"Tungurahua, Ecuador",Planta Ósmosis,Preventivo,En Alerta,5.39,7.31,Sí,653.38
+OT-2026-275,2026-06-06,El Oro,Ecuador,"El Oro, Ecuador",Equipo Crítico,Correctivo,Operativo,12.95,11.31,Sí,640.11
+OT-2026-276,2026-04-26,Pichincha,Ecuador,"Pichincha, Ecuador",Equipo Crítico,Correctivo,Operativo,8.12,11.45,Sí,1485.01
+OT-2026-277,2026-03-12,Guayas,Ecuador,"Guayas, Ecuador",Generador Eléctrico,Correctivo,Operativo,13.28,17.92,Sí,632.0
+OT-2026-278,2026-03-16,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,8.58,16.15,Sí,342.82
+OT-2026-279,2026-11-10,Pichincha,Ecuador,"Pichincha, Ecuador",Generador Eléctrico,Preventivo,Operativo,0.78,15.31,Sí,441.2
+OT-2026-280,2026-01-08,Loja,Ecuador,"Loja, Ecuador",Equipo Crítico,Preventivo,Operativo,1.21,17.21,Sí,221.15
+OT-2026-281,2026-07-14,Sucumbíos,Ecuador,"Sucumbíos, Ecuador",Equipo Crítico,Preventivo,Operativo,2.58,14.27,Sí,442.41
+OT-2026-282,2026-09-22,Manabí,Ecuador,"Manabí, Ecuador",Planta Ósmosis,Preventivo,Operativo,3.6,3.41,Sí,534.86
+OT-2026-283,2026-04-03,Manabí,Ecuador,"Manabí, Ecuador",Tablero Eléctrico / UPS,Preventivo,Operativo,2.08,12.97,Sí,97.96
+OT-2026-284,2026-08-19,Azuay,Ecuador,"Azuay, Ecuador",Planta Ósmosis,Preventivo,Operativo,3.27,7.13,Sí,384.21
+OT-2026-285,2026-01-27,El Oro,Ecuador,"El Oro, Ecuador",Sistema Hidroneumático,Correctivo,Fuera de Servicio,28.79,0.56,Sí,187.79
+OT-2026-286,2026-09-01,Guayas,Ecuador,"Guayas, Ecuador",Equipo Crítico,Preventivo,Operativo,1.36,10.26,Sí,457.67
+OT-2026-287,2026-01-26,Orellana,Ecuador,"Orellana, Ecuador",Generador Eléctrico,Preventivo,Operativo,2.81,10.34,Sí,403.13
+OT-2026-288,2026-10-09,Orellana,Ecuador,"Orellana, Ecuador",Equipo Crítico,Preventivo,Operativo,1.46,12.68,Sí,443.67
+OT-2026-289,2026-05-28,El Oro,Ecuador,"El Oro, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,2.68,9.19,Sí,314.79
+OT-2026-290,2026-08-27,Azuay,Ecuador,"Azuay, Ecuador",Planta Ósmosis,Correctivo,Operativo,11.84,76.85,No,646.29
+OT-2026-291,2026-01-04,Orellana,Ecuador,"Orellana, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,2.66,6.28,Sí,53.47
+OT-2026-292,2026-10-02,Tungurahua,Ecuador,"Tungurahua, Ecuador",Equipo Crítico,Correctivo,Operativo,13.88,13.19,Sí,1309.81
+OT-2026-293,2026-05-24,Tungurahua,Ecuador,"Tungurahua, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,15.48,10.92,Sí,418.45
+OT-2026-294,2026-08-20,Manabí,Ecuador,"Manabí, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,0.89,16.48,Sí,273.42
+OT-2026-295,2026-06-17,Pichincha,Ecuador,"Pichincha, Ecuador",Planta Ósmosis,Correctivo,Fuera de Servicio,31.87,7.31,Sí,317.01
+OT-2026-296,2026-06-09,Orellana,Ecuador,"Orellana, Ecuador",Sistema Hidroneumático,Correctivo,Operativo,5.21,14.02,Sí,250.36
+OT-2026-297,2026-05-19,Pichincha,Ecuador,"Pichincha, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,1.59,1.39,Sí,304.64
+OT-2026-298,2026-08-17,Azuay,Ecuador,"Azuay, Ecuador",Sistema Hidroneumático,Preventivo,Operativo,3.15,16.65,Sí,280.51
+OT-2026-299,2026-04-29,Loja,Ecuador,"Loja, Ecuador",Generador Eléctrico,Correctivo,Operativo,16.61,12.14,Sí,504.75
+OT-2026-300,2026-06-28,Azuay,Ecuador,"Azuay, Ecuador",Generador Eléctrico,Preventivo,Operativo,3.0,1.74,Sí,120.92

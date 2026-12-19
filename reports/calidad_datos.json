@@ -1,0 +1,33 @@
+{
+  "generado_utc": "2026-12-19T05:34:35+00:00",
+  "archivo_entrada": "C:\\Proyectos\\monitoreo-infraestructura-bi\\data\\raw\\reportes_campo_raw.csv",
+  "archivo_salida": "C:\\Proyectos\\monitoreo-infraestructura-bi\\data\\processed\\datos_limpios_bi.csv",
+  "filas_entrada": 303,
+  "filas_salida": 300,
+  "duplicados_eliminados": 3,
+  "provincias_normalizadas": 65,
+  "activos_normalizados": 59,
+  "mantenimientos_normalizados": 37,
+  "estados_normalizados": 43,
+  "fechas_estandarizadas": 92,
+  "decimales_corregidos": 171,
+  "nulos_imputados": 35,
+  "total_correcciones_aplicadas": 505,
+  "provincias_unicas": [
+    "Azuay",
+    "El Oro",
+    "Guayas",
+    "Imbabura",
+    "Loja",
+    "Manabí",
+    "Orellana",
+    "Pichincha",
+    "Sucumbíos",
+    "Tungurahua"
+  ],
+  "rango_fechas": {
+    "min": "2026-01-03",
+    "max": "2026-11-29"
+  },
+  "cumplimiento_sla_72h_pct": 96.33
+}
