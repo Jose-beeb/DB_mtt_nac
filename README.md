@@ -4,6 +4,8 @@ Prototipo de analítica operativa y estratégica para el seguimiento de mantenim
 
 > **Privacidad y Seguridad de la Información:** Este proyecto utiliza **datos 100% simulados (sintéticos)**. No contiene información real, clínica ni datos personales sujetos a la LOPDP.
 
+> **Tablero interactivo en vivo:** [Abrir en Power BI](https://app.powerbi.com/view?r=eyJrIjoiNTRkNGNkMGItYWI2NC00ZmZlLWE0MDAtZmM1ZjM0ZGQ3MTgxIiwidCI6ImFhZjAxNDIwLThmMzItNDllNS1iY2VmLTc5NTM0MGMxZjk2YSJ9)
+
 ---
 
 ## 1. Problema que resuelve
